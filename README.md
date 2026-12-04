@@ -62,8 +62,6 @@ scripts/
 └── go2_real_slam.rviz            # 地图、扫描、机器人与三维点云显示配置
 ```
 
-文件名仅将原来的 `go2w` 改为 `go2`。主脚本、YAML 参数和 RViz 配置内容保持原样；启动脚本只同步修改参数文件和 RViz 文件的引用名称。运行时节点名 `go2w_real_slam_bridge`、类名、ROS 包名 `go2w_driver` 及 `--go2w` 兼容选项仍沿用原项目定义。
-
 ## 环境与依赖
 
 - Ubuntu 22.04 / ROS 2 Humble；WSL 2 需要能够接收机器人 DDS 数据。
